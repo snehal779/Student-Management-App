@@ -22,8 +22,20 @@ Student information is stored locally using SQLite, ensuring that records remain
 - **SQLiteOpenHelper** – Database creation and management.
 
 ## Screenshots
+### Student List
+![Student List](screenshots/student_list.jpeg)
 
+### Add Student
+![Add Student](screenshots/add_student.jpeg)
 
+### Student Details
+![Student Details](screenshots/student_details.jpeg)
+
+### Options Menu
+![Options Menu](screenshots/long_press_menu.jpeg)
+
+### Edit Student
+![Edit Student](screenshots/edit_student.jpeg)
 
 ## Getting Started
 
