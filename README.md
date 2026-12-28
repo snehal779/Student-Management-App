@@ -24,14 +24,14 @@ Student information is stored locally using SQLite, ensuring that records remain
 ## Screenshots
 
 <p align="center">
-  <img src="screenshots/add_student.png" width="180"/>
-  <img src="screenshots/student_list.png" width="180"/>
-  <img src="screenshots/details.png" width="180"/>
+  <img src="screenshots/add_student.jpeg" width="180"/>
+  <img src="screenshots/student_list.jpeg" width="180"/>
+  <img src="screenshots/student_details.jpeg" width="180"/>
 </p>
 
 <p align="center">
-  <img src="screenshots/edit_student.png" width="180"/>
-  <img src="screenshots/long_press_menu.png" width="180"/>
+  <img src="screenshots/edit_student.jpeg" width="180"/>
+  <img src="screenshots/long_press_menu.jpeg" width="180"/>
 </p>
 
 ## Getting Started
