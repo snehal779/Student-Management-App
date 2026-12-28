@@ -1,5 +1,6 @@
 package com.example.app02.ui.theme.screens
 
+import android.graphics.fonts.Font
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -21,6 +22,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
@@ -41,8 +43,8 @@ fun StudentAddScreen(studentViewModel: StudentViewModel,onNavigatelist:()->Unit)
     var marks = rememberTextFieldState("")
 
     Column(Modifier.fillMaxWidth()) {
-        Text("Add Student", Modifier.fillMaxWidth().padding(top = 40.dp, bottom = 20.dp), textAlign = TextAlign.Center, color = Color(
-            0xFF107BB4), style = Typography.titleLarge
+        Text("Add Student", Modifier.fillMaxWidth().padding(top = 60.dp, bottom = 20.dp), textAlign = TextAlign.Center, color = Color(
+            0xFF3384E7), style = Typography.titleLarge, fontWeight = FontWeight.Bold
         )
         TextField(name, Modifier.fillMaxWidth().padding(15.dp), label = {Text("Name")},
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Text),shape = RoundedCornerShape(8.dp))

@@ -46,7 +46,7 @@ fun StudentListScreen(studentViewModel: StudentViewModel,onNavigateAdd:()->Unit,
 
     Scaffold(
         topBar = { TopAppBar(
-            {Text("My App", fontFamily = FontFamily.Cursive, fontWeight = FontWeight.ExtraBold, color = Color.White)},
+            {Text("StudentApp", fontFamily = FontFamily.Cursive, fontWeight = FontWeight.ExtraBold, color = Color.White)},
             colors = TopAppBarDefaults.topAppBarColors(Color(0xFF3AB5E7)
                 ),
             actions = { Icon(painterResource(R.drawable.add),null,
