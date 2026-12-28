@@ -57,6 +57,9 @@ fun StudentAddScreen(studentViewModel: StudentViewModel,onNavigatelist:()->Unit)
                 marks = marks.text.toString().toDouble())
             studentViewModel.insertStudent(student)
             onNavigatelist()
-        }, Modifier.align(Alignment.CenterHorizontally) ,colors = ButtonDefaults.buttonColors(Color(0xFF07670D))) { Text("save")}
+        }, Modifier.align(Alignment.CenterHorizontally) ,colors = ButtonDefaults.buttonColors(Color(
+            0xFF2660C7
+        )
+        )) { Text("save")}
     }
 }

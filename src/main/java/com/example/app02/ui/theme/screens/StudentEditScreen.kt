@@ -53,7 +53,7 @@ fun StudentEditScreen(studentViewModel: StudentViewModel,onNavigateList:()->Unit
                 marks = marks.text.toString().toDouble()
             )
             studentViewModel.updateStudent(student)
-            onNavigateList()}, Modifier.align(Alignment.CenterHorizontally) ,colors = ButtonDefaults.buttonColors(Color(0xFF07670D))) { Text("Update")}
+            onNavigateList()}, Modifier.align(Alignment.CenterHorizontally) ,colors = ButtonDefaults.buttonColors(Color(0xFF2660C7))) { Text("Update")}
 
     }
 }
